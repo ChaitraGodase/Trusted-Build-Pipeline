@@ -1,0 +1,41 @@
+# Private Cosign signing keys - NEVER commit
+keys/*.key
+cosign.key
+
+# Python virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Local databases - preserve locally, do not publish
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Security tool binaries - install separately on each platform
+tools/*.exe
+tools/cosign
+
+# Generated SBOM and vulnerability scan reports
+sbom/*.json
+sbom/**/sbom.cdx.json
+sbom/**/grype-report.json
