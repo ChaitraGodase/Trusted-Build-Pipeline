@@ -39,3 +39,11 @@ tools/cosign
 sbom/*.json
 sbom/**/sbom.cdx.json
 sbom/**/grype-report.json
+# Ignore all generated SBOMs, scan reports and test artifacts
+sbom/
+# Local end-to-end security test artifacts
+api-tampering-test.txt
+e2e-safe-test.txt
+tamper-demo-original.txt
+tamper-demo-signed.txt
+e2e-safe-source/
